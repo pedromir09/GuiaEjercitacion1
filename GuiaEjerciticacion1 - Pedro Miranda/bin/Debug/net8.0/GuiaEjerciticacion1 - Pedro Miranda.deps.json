@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "GuiaEjerciticacion1 - Pedro Miranda/1.0.0": {
+        "runtime": {
+          "GuiaEjerciticacion1 - Pedro Miranda.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GuiaEjerciticacion1 - Pedro Miranda/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

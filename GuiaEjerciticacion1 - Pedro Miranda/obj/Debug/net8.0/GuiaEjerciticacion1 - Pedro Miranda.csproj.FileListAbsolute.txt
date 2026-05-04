@@ -1,0 +1,14 @@
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\bin\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.exe
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\bin\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.deps.json
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\bin\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.runtimeconfig.json
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\bin\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.dll
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\bin\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.pdb
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.AssemblyInfoInputs.cache
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.AssemblyInfo.cs
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.csproj.CoreCompileInputs.cache
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.dll
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\refint\GuiaEjerciticacion1 - Pedro Miranda.dll
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.pdb
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\GuiaEjerciticacion1 - Pedro Miranda.genruntimeconfig.cache
+C:\Users\Dell5400\Desktop\PM\GuiaEjerciticacion1 - Pedro Miranda\obj\Debug\net8.0\ref\GuiaEjerciticacion1 - Pedro Miranda.dll
